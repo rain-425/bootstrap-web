@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bootstrap 主題網頁</title>
+  </head>
+  <body>
+    <!-- 導覽列 -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Bootstrap 探索</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="#intro">簡介</a></li>
+            <li class="nav-item"><a class="nav-link" href="#features">核心特色</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- 主視覺區塊 -->
+    <header id="intro" class="bg-light py-5 text-center">
+      <div class="container py-5">
+        <h1 class="display-4 fw-bold text-primary">使用 Vite + Bootstrap 打造網頁</h1>
+        <p class="lead text-muted my-3">
+          Bootstrap 是全球最受歡迎的前端 CSS 框架，結合 Vite 的極速開發體驗，讓響應式網頁設計變得輕鬆簡單。
+        </p>
+        <a href="#features" class="btn btn-primary btn-lg mt-2">了解更多特色</a>
+      </div>
+    </header>
+
+    <!-- 特色卡片區 -->
+    <section id="features" class="container my-5">
+      <h2 class="text-center mb-4 fw-bold">Bootstrap 三大核心特色</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title text-primary fw-bold">格線系統 (Grid System)</h5>
+              <p class="card-text">內建強大的 12 欄響應式排版系統，輕鬆適應手機、平板與電腦螢幕。</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title text-primary fw-bold">豐富元件 (Components)</h5>
+              <p class="card-text">提供按鈕、導覽列、卡片、輪播圖與彈跳視窗等現成元件，隨插即用。</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title text-primary fw-bold">通用類別 (Utilities)</h5>
+              <p class="card-text">透過簡單的 class 名稱即可快速調整間距、顏色、字體大小與對齊方式。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+      <p class="mb-0">&copy; 2026 Bootstrap 主題作業</p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
